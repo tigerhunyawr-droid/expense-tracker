@@ -1,1 +1,0 @@
-Staging branch for Day 6: Expense Tracker.
